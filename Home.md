@@ -1,1 +1,4 @@
 Model Based Systems Engineering (MBSE) methodology allows a single, unified, in silica model to capture the systems from early analysis and specification to implementation, verification and validation. Instead of a series of static disconnected documents of software, hardware, mechatronic design, biochemical reactions together with fluidic design; this model provides a connected and unified multi-disciplinary environment to define the whole integrated systems. The model based system allows efficient executable models and simulation for validating systems and to tackle technical risks early and robustly. Framework and templates formed by this model can be also used to accelerate new device development and approval; dependability (safety, reliability, security etc.) and other regulatory requirements can be integrated to the model.
+
+Ersin Evin and Yıldız Uludağ
+BILGEM - The Scientific and Technological Research Council of Turkey (TUBITAK)
